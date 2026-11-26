@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Aprendendo JavaScript</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <h1>Aprendendo JavaScript</h1>
+
+        <p>Um site simples para aprender os principais conceitos de JavaScript</p>
+
+    </header>
+
+
+    <nav>
+
+        <a href="#inicio">Início</a>
+        <a href="#variaveis">Variáveis</a>
+        <a href="#operadores">Operadores</a>
+        <a href="#decisao">Decisão</a>
+        <a href="#repeticao">Repetição</a>
+        <a href="#vetores">Vetores</a>
+        <a href="#funcoes">Funções</a>
+        <a href="#formulario">Formulário</a>
+
+    </nav>
+
+
+    <main>
+
+        <!-- INÍCIO -->
+
+        <section id="inicio">
+
+            <h2>O que é JavaScript?</h2>
+
+            <p>
+                JavaScript é uma linguagem de programação muito utilizada
+                para tornar as páginas da internet interativas e dinâmicas.
+            </p>
+
+            <button onclick="mostrarMensagem()">
+                Clique aqui
+            </button>
+
+            <p id="mensagem"></p>
+
+        </section>
+
+
+        <!-- VARIÁVEIS -->
+
+        <section id="variaveis">
+
+            <h2>Variáveis</h2>
+
+            <p>
+                Variáveis são utilizadas para armazenar informações.
+                Em JavaScript podemos utilizar <b>let</b>, <b>var</b> e <b>const</b>.
+            </p>
+
+            <button onclick="exemploVariavel()">
+                Executar exemplo
+            </button>
+
+            <p id="resultadoVariavel"></p>
+
+        </section>
+
+
+        <!-- OPERADORES -->
+
+        <section id="operadores">
+
+            <h2>Operadores Aritméticos</h2>
+
+            <p>
+                Podemos realizar operações matemáticas utilizando JavaScript.
+            </p>
+
+            <input type="number" id="numero1" placeholder="Primeiro número">
+
+            <input type="number" id="numero2" placeholder="Segundo número">
+
+            <button onclick="calcular()">
+                Calcular
+            </button>
+
+            <div id="resultadoCalculo"></div>
+
+        </section>
+
+
+        <!-- DECISÃO -->
+
+        <section id="decisao">
+
+            <h2>Estruturas de Decisão</h2>
+
+            <p>
+                O comando if é utilizado para verificar uma condição.
+            </p>
+
+            <input type="number" id="idade" placeholder="Digite sua idade">
+
+            <button onclick="verificarIdade()">
+                Verificar
+            </button>
+
+            <p id="resultadoIdade"></p>
+
+        </section>
+
+
+        <!-- REPETIÇÃO -->
+
+        <section id="repeticao">
+
+            <h2>Estrutura de Repetição</h2>
+
+            <p>
+                O comando for pode ser utilizado para repetir uma ação várias vezes.
+            </p>
+
+            <button onclick="contar()">
+                Contar de 1 até 10
+            </button>
+
+            <p id="contador"></p>
+
+        </section>
+
+
+        <!-- VETORES -->
+
+        <section id="vetores">
+
+            <h2>Vetores</h2>
+
+            <p>
+                Vetores permitem armazenar vários valores dentro de uma única variável.
+            </p>
+
+            <button onclick="mostrarVetor()">
+                Mostrar vetor
+            </button>
+
+            <p id="resultadoVetor"></p>
+
+        </section>
+
+
+        <!-- FUNÇÕES -->
+
+        <section id="funcoes">
+
+            <h2>Funções</h2>
+
+            <p>
+                Funções são blocos de código que podem ser executados
+                quando forem necessários.
+            </p>
+
+            <input type="text" id="nome" placeholder="Digite seu nome">
+
+            <button onclick="saudacao()">
+                Enviar
+            </button>
+
+            <p id="resultadoNome"></p>
+
+        </section>
+
+
+        <!-- FORMULÁRIO -->
+
+        <section id="formulario">
+
+            <h2>Formulário com JavaScript</h2>
+
+            <p>
+                Este formulário possui validação utilizando JavaScript.
+            </p>
+
+            <form onsubmit="validarFormulario(event)">
+
+                <label>Nome:</label>
+
+                <input type="text" id="nomeForm">
+
+
+                <label>Email:</label>
+
+                <input type="email" id="emailForm">
+
+
+                <label>Idade:</label>
+
+                <input type="number" id="idadeForm">
+
+
+                <button type="submit">
+                    Enviar formulário
+                </button>
+
+            </form>
+
+            <p id="resultadoFormulario"></p>
+
+        </section>
+
+
+        <!-- DOM -->
+
+        <section>
+
+            <h2>Manipulação do DOM</h2>
+
+            <p id="textoDOM">
+                Este texto pode ser alterado com JavaScript.
+            </p>
+
+            <button onclick="alterarTexto()">
+                Alterar texto
+            </button>
+
+        </section>
+
+
+        <!-- LOCAL STORAGE -->
+
+        <section>
+
+            <h2>LocalStorage</h2>
+
+            <p>
+                Podemos salvar informações no navegador utilizando LocalStorage.
+            </p>
+
+            <input type="text" id="dado" placeholder="Digite alguma informação">
+
+            <button onclick="salvarDado()">
+                Salvar
+            </button>
+
+            <button onclick="mostrarDado()">
+                Mostrar
+            </button>
+
+            <p id="resultadoStorage"></p>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <p>
+            Site desenvolvido para a atividade de JavaScript - Aula 15
+        </p>
+
+        <p>
+            Desenvolvido por José Ademir
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
